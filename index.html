@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Barber Shop | Reserva tu cita</title>
+
+  <!-- Fuente estilo barber -->
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2 class="titulo-inicio">KENEDY BARBER SHOP</h2>
+  <div class="container">
+
+    <!-- Logo (opcional) -->
+    <img src="descarga.jpeg" class="logo" alt="Logo Barbería">
+
+    <h1>BARBER SHOP</h1>
+    <p>Reserva tu cita fácil y rápido</p>
+
+    <form id="citaForm">
+      <label>Nombre</label>
+      <input type="text" id="nombre" required>
+      <label>Servicio</label>
+      <select id="servicio" required>
+        <option value="">Selecciona</option>
+        <option>Corte clásico</option>
+        <option>Fade</option>
+        <option>Barba</option>
+        <option>Corte + Barba</option>
+      </select>
+
+      <label>Fecha</label>
+      <input type="date" id="fecha" required>
+
+      <label>Hora</label>
+      <input type="time" id="hora" required>
+
+      <button type="submit">📲 Apartar cita por WhatsApp</button>
+    </form>
+
+  </div>
+      <img src="descarga (1).jpeg" alt="catalogo"class=catalogo>
+
+  <script src="script.js"></script>
+</body>
+</html>
